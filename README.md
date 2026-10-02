@@ -1,11 +1,15 @@
 <h2 align="center">Wasi Mahin</h2>
 
 <p align="center">
-  <strong>Data Analyst &amp; Business Intelligence &nbsp;·&nbsp; MIS + Accountancy @ CSULB &nbsp;·&nbsp; GPA 3.87</strong><br/>
-  Building production automation tools and data systems that deliver measurable, business-ready results
+  <strong>Financial Systems Assistant &nbsp;·&nbsp; Associated Students, Inc., CSULB &nbsp;·&nbsp; MIS &amp; Accountancy</strong><br/>
+  I keep the books for two university entities and build the automation behind them
 </p>
 
 <p align="center">
+  <a href="https://wasimahin.com">
+    <img src="https://img.shields.io/badge/Website-wasimahin.com-1f2937?style=flat-square" alt="Website" />
+  </a>
+  &nbsp;
   <a href="https://linkedin.com/in/wasi-mahin">
     <img src="https://img.shields.io/badge/LinkedIn-Wasi%20Mahin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -13,110 +17,117 @@
   <a href="mailto:wasimahin@gmail.com">
     <img src="https://img.shields.io/badge/Email-wasimahin%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Open%20To-Summer%20%2F%20Fall%202026%20Internships-35c26b?style=flat-square" alt="Open to internships" />
 </p>
 
 ---
 
 ## About
 
-MIS & Accountancy dual-major at Cal State Long Beach (GPA: 3.87 · President's Honor List every semester) with 1.5+ years of production experience engineering Python automation tools, Power BI and Tableau dashboards, ETL pipelines, and SQL-driven financial analytics. I bridge technical fluency with financial domain expertise — two of my tools are live in production at ASI CSULB, cutting processing times by **up to 96%**. Actively seeking Summer/Fall 2026 internships in **Data Analytics** or **Business Intelligence**.
+Financial Systems Assistant in the Business Office at Associated Students, Inc., Cal State Long Beach. I keep the books for ASI and the University Student Union and build the automation behind them. Two Python tools I wrote run every day inside Microsoft Dynamics 365 Business Central: one cut invoice entry **~96%**, the other cut manual journal entry by **up to 95%**. B.S. Management Information Systems & Accountancy, May 2027.
 
 ---
 
-## 🔧 Production Projects
+## 🔧 Production Tools
 
 ### [Snehin Check Request Helper](https://github.com/wasimahin/snehin-check-request-helper)
-> Python · pdfplumber · PyMuPDF · pyautogui · CustomTkinter · Microsoft Dynamics 365 BC
+> Python · pdfplumber · PyMuPDF · pyautogui · Microsoft Dynamics 365 Business Central
 
-Desktop RPA application that parses vendor invoice PDFs and auto-enters all data into Microsoft Dynamics 365 Business Central via UI automation — zero API integration, no ERP credentials required.
+Desktop tool that parses vendor invoice PDFs, validates the data, flags duplicates and enters it into Business Central through UI automation. No API integration, no ERP credentials.
 
 | Metric | Before | After |
 |---|---|---|
-| Time per invoice | 3–5 minutes | 3–10 seconds |
+| Time per invoice | 3–5 minutes | under 10 seconds |
 | Processing time reduction | — | **~96%** |
 | API / credentials required | — | **None** |
 
-✅ **Live in production at ASI CSULB**
+✅ **Runs daily at ASI CSULB**
 
 ---
 
 ### [BC Journal Entry Bot](https://github.com/wasimahin/bc-journal-entry-bot)
-> Python · pdfplumber · openpyxl · pyautogui · CustomTkinter · Microsoft Dynamics 365 BC
+> Python · pdfplumber · openpyxl · pyautogui · Microsoft Dynamics 365 Business Central
 
-Reads DocuSign journal entry PDFs and CashNet Excel files, structures debit/credit journal lines, and auto-enters complete entries into Business Central via hotkey-triggered automation.
+Reads DocuSign journal entry PDFs and CashNet Excel files, structures debit/credit lines, checks the balance and enters complete entries into Business Central on a hotkey.
 
 | Metric | Before | After |
 |---|---|---|
 | Time per entry (simple) | ~2 minutes | ~5 seconds |
-| Time per entry (complex) | ~15 minutes | ~30–60 seconds |
+| Time per entry (multi-line) | ~15 minutes | ~30–60 seconds |
 | Processing time reduction | — | **Up to 95%** |
 
-✅ **Live in production at ASI CSULB**
-
----
-
-## 🏆 Achievements
-
-- **Datathon — 3rd Place** · Applied end-to-end data analysis, feature engineering, and visualization under time constraints to extract actionable insights from raw datasets
-
----
-
-## 🛠 Tech Stack
-
-**Analytics & Business Intelligence**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Excel Advanced](https://img.shields.io/badge/Excel%20%28Advanced%29-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![KPI Dashboards](https://img.shields.io/badge/KPI%20Dashboard%20Design-333?style=flat-square)
-
-**Programming & Data Engineering**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![ETL Pipelines](https://img.shields.io/badge/ETL%20Pipelines-333?style=flat-square)
-![PDF Data Extraction](https://img.shields.io/badge/PDF%20Data%20Extraction-cc0000?style=flat-square)
-![Workflow Automation](https://img.shields.io/badge/Workflow%20Automation-333?style=flat-square)
-
-**Finance & Strategy**
-
-![Financial Analysis](https://img.shields.io/badge/Financial%20Statement%20Analysis-1a7a4a?style=flat-square)
-![Budget Forecasting](https://img.shields.io/badge/Budget%20Planning%20%26%20Forecasting-1a7a4a?style=flat-square)
-![Variance Analysis](https://img.shields.io/badge/Variance%20Analysis-1a7a4a?style=flat-square)
-
-**Platforms & Tools**
-
-![Microsoft Dynamics 365](https://img.shields.io/badge/Dynamics%20365%20BC-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+✅ **Runs daily at ASI CSULB**
 
 ---
 
 ## 💼 Experience
 
-**Vice President of Finance** &nbsp;·&nbsp; Association for Information Systems – CSULB &nbsp;·&nbsp; *May 2026 – Present*
-- Oversee financial planning, budget management, and resource allocation for a 100+ member organization, managing a $5,000+ operating budget and external grant funding across workshops, seminars, and large-scale events
-- Analyze financial data to support strategic decision-making; leading improvements to financial tracking and reporting processes to enhance transparency and scalability
+**Financial Systems Assistant** &nbsp;·&nbsp; Associated Students, Inc. – CSULB &nbsp;·&nbsp; *Sep 2026 – Present*
+- Cut invoice entry ~96% (3–5 minutes to under 10 seconds) and manual journal entry up to 95% by building and maintaining two Python automation tools that run daily inside Microsoft Dynamics 365 Business Central with no API integration
+- Cut reporting-pipeline processing time 70–80% by building AI-assisted extraction, validation and reporting workflows with Microsoft Copilot
+- Protect confidential financial data for ASI and USU by reviewing AI-supported tools for risk and implementing access controls, data-protection and internal-control safeguards
+- Keep the ASI and USU books audit-ready by preparing journal entries and account adjustments and supporting accounts payable, reconciliations, year-end close and budget development
 
-**Lead Business Office Representative** &nbsp;·&nbsp; Associated Students Inc. – CSULB &nbsp;·&nbsp; *Feb 2026 – Present*
-- Engineered two production Python automation tools — Snehin Check Request Helper (~96% reduction) and BC Journal Entry Bot (up to 95% reduction) — both live with zero API integration
-- Oversee financial documentation for 500+ registered campus organizations: accounts payable, purchase orders, bank reconciliations, document auditing, and compliance verification
-- Automated financial data extraction, validation, and reporting pipelines using Microsoft Copilot, reducing processing time by 70–80% across ASI and USU operations
-- Deliver SQL-driven budget analysis, assist in budget creation for ASI and USU, and maintain 100% data accuracy across all financial statement and audit cycles
-- Redesigned end-to-end office workflows achieving 50% operational efficiency gain; standardized protocols adopted team-wide
+**Lead Business Office Representative** &nbsp;·&nbsp; Associated Students, Inc. – CSULB &nbsp;·&nbsp; *Feb 2026 – Sep 2026*
+- Raised office efficiency 50% by redesigning workflows adopted team-wide and training 3 new hires with SOPs and scenario-based guides
+- Kept 100% data accuracy across 500+ accounts by running monthly and ad-hoc internal audits and preparing reconciliations and supporting schedules for the 2025–26 external year-end audit
+- Processed 50–100+ vendor invoices a week (up to 200 at peak) for 500+ campus organizations by owning the full accounts payable cycle for ASI and USU, from intake and GL coding to journal entry
+
+**Business Office Representative** &nbsp;·&nbsp; Associated Students, Inc. – CSULB &nbsp;·&nbsp; *Oct 2024 – Feb 2026*
+- Cut check-processing time 80% by implementing an upgraded financial system
+- Reconciled financial statements for 20+ student organizations and co-developed the 2025–26 ASI and USU operating budgets
 
 **Business Analyst Intern (Project Microsoft)** &nbsp;·&nbsp; Association for Information Systems – CSULB &nbsp;·&nbsp; *Sep – Nov 2025*
-- Engineered interactive Power BI dashboards using DAX and custom data models, transforming raw datasets into executive-ready KPI visualizations for Microsoft stakeholders
-- Built ETL pipelines in Microsoft Fabric; conducted correlation analysis and market research generating insights that shaped project strategy
-- Executed SWOT and cost-benefit analyses; co-authored and delivered business pitches to Microsoft representatives, securing stakeholder confidence
+- Turned raw audience and performance data into executive-ready KPI dashboards for Microsoft presentations by building Power BI models (DAX) and Microsoft Fabric ETL pipelines
+- Shaped project strategy by running correlation analysis, market research, SWOT and cost-benefit studies, and co-delivered the business pitch to Microsoft representatives
 
-**Business Office Representative** &nbsp;·&nbsp; Associated Students Inc. – CSULB &nbsp;·&nbsp; *Oct 2024 – Feb 2026*
-- Reduced check processing time by 80% by implementing an upgraded financial system
-- Co-developed 2025–2026 ASI and USU operating budgets; managed and reconciled financial statements for 20+ student organizations
+**Vice President of Finance** &nbsp;·&nbsp; Association for Information Systems – CSULB &nbsp;·&nbsp; *May 2026 – Present*
+- Fund weekly workshops, seminars and semester events for a 100+ member organization by managing a $5,000+ operating budget plus external grant funding
+
+---
+
+## 🏆 Achievements
+
+- **AIS Annual Datathon 2026 — 3rd place** · Tableau analysis of income growth and regional inequality
+- **President's List** · five semesters, Cal State Long Beach
+
+---
+
+## 🛠 Skills
+
+**Finance & Accounting**
+
+![Accounts Payable](https://img.shields.io/badge/Accounts%20Payable-1a7a4a?style=flat-square)
+![Journal Entries](https://img.shields.io/badge/Journal%20Entries-1a7a4a?style=flat-square)
+![Reconciliation](https://img.shields.io/badge/Account%20%26%20Bank%20Reconciliation-1a7a4a?style=flat-square)
+![Internal Audit](https://img.shields.io/badge/Internal%20Audit-1a7a4a?style=flat-square)
+![Internal Controls](https://img.shields.io/badge/Internal%20Controls-1a7a4a?style=flat-square)
+![Budgeting](https://img.shields.io/badge/Budgeting%20%26%20Forecasting-1a7a4a?style=flat-square)
+![Variance Analysis](https://img.shields.io/badge/Variance%20Analysis-1a7a4a?style=flat-square)
+![Year-End Close](https://img.shields.io/badge/Year--End%20Close-1a7a4a?style=flat-square)
+
+**Automation & AI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-333?style=flat-square)
+![Workflow Automation](https://img.shields.io/badge/Workflow%20Automation-333?style=flat-square)
+![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Access Controls](https://img.shields.io/badge/Access%20Controls%20%26%20Data%20Protection-333?style=flat-square)
+
+**Data & BI**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel%20%28Power%20Query%2C%20Pivot%20Tables%29-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![ETL Pipelines](https://img.shields.io/badge/ETL%20Pipelines-333?style=flat-square)
+
+**Platforms**
+
+![Dynamics 365 BC](https://img.shields.io/badge/Dynamics%20365%20Business%20Central-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
@@ -124,9 +135,9 @@ Reads DocuSign journal entry PDFs and CashNet Excel files, structures debit/cred
 
 **B.S. Management Information Systems & Accountancy** &nbsp;·&nbsp; California State University, Long Beach &nbsp;·&nbsp; *Expected May 2027*
 
-GPA: **3.87** &nbsp;·&nbsp; President's Honor List — Every Semester
+President's List, five semesters
 
-*Relevant coursework:* Business Data Analysis & Programming · Management Information Systems · Business Application Programming · Systems Analysis & Design · Database Management · Business Statistics · Intermediate Accounting I & II · Federal Tax Law · Cost Accounting · Business Finance
+*Relevant coursework:* Intermediate Accounting A & B · Cost Accounting · Federal Tax Law · Business Finance · Database Management · Business Application Programming · Systems Analysis & Design · Business Statistics · *in progress:* Auditing · Business Intelligence · Business Strategy & Policy
 
 ---
 
@@ -137,6 +148,7 @@ GPA: **3.87** &nbsp;·&nbsp; President's Honor List — Every Semester
 | Career Essentials in Data Analysis | Microsoft & LinkedIn Learning |
 | Data Manipulation in SQL | DataCamp |
 | Creating & Analyzing Dashboards in Tableau | DataCamp |
+| Analyzing Data in Tableau | DataCamp |
 | Introduction to Tableau | DataCamp |
 
 ---
@@ -145,24 +157,16 @@ GPA: **3.87** &nbsp;·&nbsp; President's Honor List — Every Semester
 
 | | |
 |---|---|
-| ⚡ Invoice processing time reduction | **~96%** — Snehin Check Request Helper |
-| ⚡ Journal entry processing time reduction | **Up to 95%** — BC Journal Entry Bot |
-| 🏢 Student organizations supported | **500+** at ASI CSULB |
+| ⚡ Invoice entry time reduction | **~96%** — Snehin Check Request Helper |
+| ⚡ Journal entry time reduction | **Up to 95%** — BC Journal Entry Bot |
+| 🤖 Reporting-pipeline time reduction | **70–80%** — Microsoft Copilot workflows |
+| 🏢 Campus organizations supported | **500+** at ASI CSULB |
+| ✅ Data accuracy across audited accounts | **100%** |
 | 📉 Office workflow efficiency gain | **50%** — adopted team-wide |
-| 🤖 API integrations required | **Zero** — pure UI automation |
-| 🎓 GPA | **3.87** · President's Honor List every semester |
-| 🏆 Datathon placement | **3rd place** |
-
----
-
-## 📬 Let's Connect
-
-I'm actively seeking **Summer / Fall 2026 internships** in Data Analytics, Business Intelligence, or Financial Analysis.
-
-📧 [wasimahin@gmail.com](mailto:wasimahin@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/wasi-mahin) &nbsp;·&nbsp; 🐙 [GitHub](https://github.com/wasimahin)
+| 🏆 Datathon placement | **3rd place** — AIS Annual Datathon 2026 |
 
 ---
 
 <p align="center">
-  <sub>Long Beach, CA &nbsp;·&nbsp; Cal State Long Beach &nbsp;·&nbsp; MIS & Accountancy '27</sub>
+  <sub>Long Beach, CA &nbsp;·&nbsp; <a href="https://wasimahin.com">wasimahin.com</a> &nbsp;·&nbsp; MIS & Accountancy '27</sub>
 </p>
